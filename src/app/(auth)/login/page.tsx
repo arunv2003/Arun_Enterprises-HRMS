@@ -60,8 +60,8 @@ export default function LoginPage() {
   } = useForm<LoginInput>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      email: '',
-      password: '',
+      email: 'admin@company.com',
+      password: 'Admin@123456',
     },
   });
 
