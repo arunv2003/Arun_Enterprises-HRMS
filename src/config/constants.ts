@@ -1,0 +1,77 @@
+export const DEFAULT_ACTIONS = [
+  'VIEW',
+  'VIEW_OWN',
+  'VIEW_ALL',
+  'CREATE',
+  'EDIT',
+  'DELETE',
+  'APPROVE',
+  'REJECT',
+  'EXPORT',
+  'IMPORT',
+  'MANAGE',
+  'ASSIGN',
+] as const;
+
+export type StandardAction = (typeof DEFAULT_ACTIONS)[number];
+
+export const AUTH_COOKIE_NAME = 'hrms_auth_token';
+
+// Legacy aliases kept only for convenience; authorization is fully dynamic via MongoDB Module & RolePermission.
+export const MODULES = {
+  DASHBOARD: 'DASHBOARD',
+  EMPLOYEE: 'EMPLOYEE',
+  DEPARTMENT: 'DEPARTMENT',
+  DESIGNATION: 'DESIGNATION',
+  BRANCH: 'BRANCH',
+  ATTENDANCE: 'ATTENDANCE',
+  LEAVE: 'LEAVE',
+  SHIFT: 'SHIFT',
+  HOLIDAY: 'HOLIDAY',
+  PAYROLL: 'PAYROLL',
+  SALARY_STRUCTURE: 'SALARY_STRUCTURE',
+  PAYSLIP: 'PAYSLIP',
+  RECRUITMENT: 'RECRUITMENT',
+  PERFORMANCE: 'PERFORMANCE',
+  ASSET: 'ASSET',
+  EXPENSE: 'EXPENSE',
+  TRAINING: 'TRAINING',
+  REPORT: 'REPORT',
+  NOTIFICATION: 'NOTIFICATION',
+  USER: 'USER',
+  ROLE: 'ROLE',
+  COMPANY_SETTING: 'COMPANY_SETTING',
+  AUDIT_LOG: 'AUDIT_LOG',
+} as const;
+
+export const PERMISSION_ACTIONS = {
+  VIEW: 'VIEW',
+  VIEW_OWN: 'VIEW_OWN',
+  VIEW_ALL: 'VIEW_ALL',
+  CREATE: 'CREATE',
+  EDIT: 'EDIT',
+  DELETE: 'DELETE',
+  APPROVE: 'APPROVE',
+  REJECT: 'REJECT',
+  EXPORT: 'EXPORT',
+  IMPORT: 'IMPORT',
+  MANAGE: 'MANAGE',
+  ASSIGN: 'ASSIGN',
+} as const;
+
+export const ROLES = {
+  SUPER_ADMIN: 'SUPER_ADMIN',
+  ADMIN: 'ADMIN',
+  HR_MANAGER: 'HR_MANAGER',
+  HR_EXECUTIVE: 'HR_EXECUTIVE',
+  DEPARTMENT_MANAGER: 'DEPARTMENT_MANAGER',
+  TEAM_LEADER: 'TEAM_LEADER',
+  EMPLOYEE: 'EMPLOYEE',
+  ACCOUNTANT: 'ACCOUNTANT',
+  PAYROLL_MANAGER: 'PAYROLL_MANAGER',
+  RECRUITER: 'RECRUITER',
+} as const;
+
+export type RoleCode = string;
+export type ModuleCode = string;
+export type PermissionAction = string;
